@@ -1,0 +1,15 @@
+numpy==2.5.5
+deepface==0.0.105
+retina-face==0.0.19
+mediapipe==1.2.3
+opencv-contrib-python-headless==5.1.0.95
+pwdlib[argon2]==0.4.2
+PyJWT==2.15.1
+cryptography==50.0.2
+python-dotenv==1.2.4
+redis==8.2.0
+fastapi==0.165.0
+uvicorn==0.54.0
+sqlalchemy==2.1.9
+pydantic==2.14.4
+python-multipart==0.0.34

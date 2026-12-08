@@ -1,0 +1,95 @@
+﻿# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.env
+
+# Python environments, bytecode, and test/build artifacts
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+coverage.xml
+*.coverage
+
+# JavaScript dependencies and generated output
+node_modules/
+frontend/dist/
+frontend/build/
+dist/
+build/
+coverage/
+.vite/
+
+# Logs and temporary files
+*.log
+*.log.*
+logs/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.out
+*~
+temp/
+tmp/
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.dump
+*.sql.gz
+*.db.gz
+*.sqlite.gz
+backups/
+**/backups/
+*.backup
+*.backup.*
+*.before_cleanup
+*.rdb
+/backend/cleanup_backup/
+/backend/face_detector.tflite
+/test_age.py
+
+# User uploads and biometric/test image data
+uploads/
+**/uploads/
+test_images/
+face_crops/
+biometric_data/
+embeddings/
+student_data/
+personal_data/
+exports/
+*.embedding
+*.npy
+*.npz
+
+# Private keys, certificates, and local credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.history/
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
